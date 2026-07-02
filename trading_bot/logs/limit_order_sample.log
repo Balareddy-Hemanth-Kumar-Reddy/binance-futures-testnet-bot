@@ -1,9 +1,0 @@
-# Sample log output for a LIMIT order (generated via demo run with mocked
-# Binance client responses, since no live testnet credentials are embedded
-# in this submission). Real runs against the live testnet produce logs in
-# this exact same format/location: logs/trading_bot.log
-
-2026-07-01 04:43:56 | INFO     | trading_bot.orders | Placing LIMIT SELL order for 0.01 BTCUSDT (price=61000.0, stop_price=None)
-2026-07-01 04:43:56 | INFO     | trading_bot.client | REQUEST: futures_create_order({'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 61000.0, 'timeInForce': 'GTC'})
-2026-07-01 04:43:56 | INFO     | trading_bot.client | RESPONSE: futures_create_order -> {'orderId': 3345678124, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0', 'avgPrice': '0.00', 'origQty': '0.01', 'price': '61000.0', 'updateTime': 1751350005000}
-2026-07-01 04:43:56 | INFO     | trading_bot.orders | Order placed successfully: orderId=3345678124 status=NEW executedQty=0 avgPrice=0.00
