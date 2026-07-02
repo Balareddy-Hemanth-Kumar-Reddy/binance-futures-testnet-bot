@@ -1,0 +1,10 @@
+# Sample log output for a MARKET order (generated via demo run with mocked
+# Binance client responses, since no live testnet credentials are embedded
+# in this submission). Real runs against the live testnet produce logs in
+# this exact same format/location: logs/trading_bot.log
+
+2026-07-01 04:43:56 | DEBUG    | trading_bot.client | Initializing Binance Futures Testnet client
+2026-07-01 04:43:56 | INFO     | trading_bot.orders | Placing MARKET BUY order for 0.01 BTCUSDT (price=None, stop_price=None)
+2026-07-01 04:43:56 | INFO     | trading_bot.client | REQUEST: futures_create_order({'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'})
+2026-07-01 04:43:56 | INFO     | trading_bot.client | RESPONSE: futures_create_order -> {'orderId': 3345678123, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.01', 'avgPrice': '60123.50', 'origQty': '0.01', 'updateTime': 1751350000000}
+2026-07-01 04:43:56 | INFO     | trading_bot.orders | Order placed successfully: orderId=3345678123 status=FILLED executedQty=0.01 avgPrice=60123.50
